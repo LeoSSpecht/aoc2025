@@ -1,0 +1,21 @@
+First
+
+Got box 1 - 29373,80345,95711,
+None matched - Box 1
+Removing old id 29884,80444,91401, - 29373,80345,95711,
+Removing old id 29884,80444,91401, - 26759,77764,94612,
+Error '29665,82556,97622,'
+648
+
+Second
+
+Got box 2 - 27309,74150,95291,
+None matched - Box 2
+Got box 2 - 29373,80345,95711,
+Both IDs - Box 2
+Both IDs did not match - Box 2 - Old id27309,74150,95291,
+Got box 2 - 29884,80444,91401,
+Both IDs - Box 2
+Both IDs did not match - Box 2 - Old id29665,82556,97622,
+Error '29665,82556,97622,'
+648
